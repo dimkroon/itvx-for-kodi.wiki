@@ -1,5 +1,5 @@
-
-===========================
+Alternative authentication methods
+==================================
 
 Before you can watch any programme with viwX you need to sign in
 with your itv account. Traditionally viwX only supported signing in with your 
