@@ -19,7 +19,7 @@ tokens on one device and import it on another. It doesn't really matter how
 you transfer the file with the saved tokens - you could store it on a flash 
 drive if both devices have a USB port, but if you want to save to a network 
 share you might need to make that share available as a file source in Kodi. 
-There is [how-to](https://dimkroon.net/en/guides/howto-add-file-source.html) 
+There is a [how-to](https://dimkroon.net/en/guides/howto-add-file-source.html) 
 regardig file sources in Kodi on my website. Keep in mind though, that 
 this primarily targets adding a web page with Kodi addon as file source, but 
 the principle of adding a (Windows) network share is basically the same.
@@ -45,13 +45,13 @@ This file can then be imported in viwX on antoher device.
 This method requires a little more hands-on work, but if you just follow 
 each step we'll get you through.
 
-First of all open a simple text editor with a new empty file. This is where 
-we'll paste the cookie data in. Use a simple text editor, not a word 
-processor like MS Word. On windows notepad will do fine.
-
 Open a web browser on a computer, visit itvx.com and sign in. 
 Ensure you're signed in by playing a video. As soon as something plays, 
 albeit an advert, you know you're signed in and you can stop playing.
+
+Open a simple text editor with a new empty file. This is where 
+we'll paste the cookie data in. Use a simple text editor, not a word 
+processor like MS Word. On windows, notepad will do nicely.
 
 Now, while you remain on itv's website, open de web browser's developer 
 tools by pressing F12. If nothing happens, try pressing Ctrl+Shift+I. 
