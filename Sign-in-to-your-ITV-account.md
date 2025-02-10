@@ -20,7 +20,7 @@ you transfer the file with the saved tokens - you could store it on a flash
 drive if both devices have a USB port, but if you want to save to a network 
 share you might need to make that share available as a file source in Kodi. 
 There is a [how-to](https://dimkroon.net/en/guides/howto-add-file-source.html) 
-regardig file sources in Kodi on my website. Keep in mind though, that 
+regarding file sources in Kodi on my website. Keep in mind though, that 
 this primarily targets adding a web page with Kodi addon as file source, but 
 the principle of adding a (Windows) network share is basically the same.
 
