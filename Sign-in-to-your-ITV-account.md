@@ -116,8 +116,8 @@ Save the file with any name you like, but use extension '.txt'; e.g
 ## Import tokens into viwX
 Open viwx's settings, enter section 'itvX account' and select 'Import 
 cookie data'. In the file browser that now appears, navigate to the file 
-you've just create. This can be a file exported from viwX on another device, 
-or a file with cookie data you copied from a web browser.
+you've just created. This can be a file exported from viwX on another device, 
+or a file with cookie data you've copied from a web browser.
 Click on the file and import will start. After import viwX will immediately 
 try to refresh the tokens. If everything is OK you'll get a notification 
 that you're now signed in. 
