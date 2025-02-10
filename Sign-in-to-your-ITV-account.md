@@ -1,4 +1,4 @@
-Sign in to your ITV account
+
 ===========================
 
 Before you can watch any programme with viwX you need to sign in
@@ -38,6 +38,7 @@ viwX's user data from one device to another. Restart Kodi and you're good to go.
 To make life a bit easier there's now an option in viwX's settings to export 
 authentication data to file in a folder of your choosing. When epxort 
 finishes successfully a message box will show up with the full path of the file.
+This file can then be imported in viwX on antoher device.
 
 
 ## Extract tokens from a web browser.
@@ -94,8 +95,8 @@ Save the file with any name you like, but use extension '.txt'; e.g
 
 ### Copy cookies from Firefox
 
-Below is as screenshot of a Firefox, but most other Firefox-like browser 
-will be no different. 
+Below is as screenshot of a Firefox, but most other Firefox-like browsers 
+will look very much the same. 
 
 
 ![firefox-cookie](https://github.com/user-attachments/assets/fc9dbb20-62fd-4cd7-bbba-8c34adbb8bc6)
