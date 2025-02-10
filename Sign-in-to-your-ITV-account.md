@@ -106,7 +106,7 @@ will look very much the same.
 2. Open 'Cookies' by clicking on the arrow next to it, and click on 
    'https://www.itv.com'
 3. Locate the cookie 'itv.Session' in the list and click on the name.
-4. Select the top row, right-click and select 'copy' on the context menu.
+4. Select the top row, right-click and select 'copy' from the context menu.
 
 Go to the text editor you opened earlier and paste the data into the editor. 
 Save the file with any name you like, but use extension '.txt'; e.g 
