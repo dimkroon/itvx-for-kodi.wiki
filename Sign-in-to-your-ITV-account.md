@@ -54,7 +54,7 @@ Open a simple text editor with a new empty file. This is where
 we'll paste the cookie data in. Use a simple text editor, not a word 
 processor like MS Word. On windows, notepad will do nicely.
 
-Now, gop back to the web browser and while you remain on itv's website, 
+Now, go back to the web browser and while you remain on itv's website, 
 open de web browser's developer tools by pressing F12. If nothing happens, 
 try pressing Ctrl+Shift+I. Depending on your browser's settings the 
 developer tools may open from the side, the bottom, or even in a separate 
