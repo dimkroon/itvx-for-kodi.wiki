@@ -90,7 +90,7 @@ Chrome-like browser will be no different.
    context menu.
 
 Go to the text editor you opened earlier and paste the data into the editor. 
-Save the file with any name you like, but use extension '.txt'; e.g 
+Save the file with any name you like, but use extension '.txt'; e.g. 
 'itv-cookie.txt'.
 
 
@@ -110,7 +110,7 @@ will look very much the same.
 4. Select the top row, right-click and select 'copy' from the context menu.
 
 Go to the text editor you opened earlier and paste the data into the editor. 
-Save the file with any name you like, but use extension '.txt'; e.g 
+Save the file with any name you like, but use extension '.txt'; e.g. 
 'itv-cookie.txt'.
 
 
