@@ -21,7 +21,7 @@ drive if both devices have a USB port, but if you want to save to a network
 share you might need to make that share available as a file source in Kodi. 
 There is a [how-to](https://dimkroon.net/en/guides/howto-add-file-source.html) 
 regarding file sources in Kodi on my website. Keep in mind though, that 
-this primarily addresses adding a web page with Kodi addon as file source, but 
+this primarily addresses adding a web page with Kodi add-ons as file source, but 
 the principle of adding a (Windows) network share is basically the same.
 
 If you have another Kodi device with viwX where you are already signed in, 
