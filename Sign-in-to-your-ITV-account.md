@@ -36,9 +36,10 @@ accessible over the network, you can simply copy the file `itv_session` in
 viwX's user data from one device to another. Restart Kodi and you're good to go.
 
 To make life a bit easier there's now an option in viwX's settings to export 
-authentication data to file in a folder of your choosing. When epxort 
-finishes successfully a message box will show up with the full path of the file.
-This file can then be imported in viwX on antoher device.
+authentication data to file in a folder of your choosing. Open viwX's settings 
+in section 'itvX account' and select the option 'export authentication tokens'. 
+When epxort finishes successfully a message box will show up with the full path 
+of the file. This file can then be imported in viwX on antoher device.
 
 
 ## Extract tokens from a web browser.
@@ -115,7 +116,7 @@ Save the file with any name you like, but use extension '.txt'; e.g
 
 ## Import tokens into viwX
 Open viwx's settings, enter section 'itvX account' and select 'Import 
-cookie data'. In the file browser that now appears, navigate to the file 
+authentication tokens'. In the file browser that now appears, navigate to the file 
 you've just created. This can be a file exported from viwX on another device, 
 or a file with cookie data you've copied from a web browser.
 Click on the file and import will start. After import viwX will immediately 
@@ -126,8 +127,8 @@ If import succeeded but sign in failed, you may want to check your network
 connection. If network was indeed the issue you can just play a video after 
 it's been fixed; you don't have to do the import again.
 
-If the option 'Import cookie data' is not present, you'll have to update viwX 
-to version 1.6.0 or higher. Visit 
+If the option 'Import authentication tokens' is not present, you'll have to 
+update viwX to version 1.6.0 or higher. Visit 
 [readme](https://github.com/dimkroon/itvx-for-kodi/blob/main/README.md#installation)
 for detail installation instruction.
 
@@ -141,5 +142,5 @@ to copying browser cookies be sure to let us know what browser you use. If
 you encounter issues with exporting, or importing files, or any other issues 
 with viwX, please do not forget to post a link to a 
 [debug log](https://kodi.wiki/view/Log_file). 
-Do NOT post your cookies or authentication tokens in the forum or on any other 
-web site. 
+NEVER post your cookies or authentication tokens in the forum or on any other 
+web site.
