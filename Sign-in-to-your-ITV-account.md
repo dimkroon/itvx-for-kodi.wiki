@@ -142,5 +142,6 @@ to copying browser cookies be sure to let us know what browser you use. If
 you encounter issues with exporting, or importing files, or any other issues 
 with viwX, please do not forget to post a link to a 
 [debug log](https://kodi.wiki/view/Log_file). 
-NEVER post your cookies or authentication tokens in the forum or on any other 
-web site.
+
+**NEVER post your cookies or authentication tokens in the forum or on any other 
+web site.**
