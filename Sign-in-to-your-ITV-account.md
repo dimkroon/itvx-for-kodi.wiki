@@ -96,7 +96,7 @@ Save the file with any name you like, but use extension '.txt'; e.g.
 
 ### Copy cookies from Firefox
 
-Below is as screenshot of a Firefox, but most other Firefox-like browsers 
+Below is a screenshot of Firefox, but most other Firefox-like browsers 
 will look very much the same. 
 
 
