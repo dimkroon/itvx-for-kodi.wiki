@@ -13,7 +13,7 @@ As a workaround, viwX 1.6.0 now offers an additional way to provide
 credentials by importing authentication tokens from a web browser or another 
 Kodi device where you are already signed in.
 
-The general idea is to save existing tokens to file and import this file in 
+The general idea is to save existing tokens to file and import this file into 
 viwX. For a lot of users this will probably mean that you'll have to save the 
 tokens on one device and import it on another. It doesn't really matter how 
 you transfer the file with the saved tokens - you could store it on a flash 
@@ -63,7 +63,7 @@ easy and click on the border and drag it as large as you can get.
 
 We now have to locate the cookie data, but that differs a bit depending on 
 the type of web browser you use. Below you'll find the procedure for both 
-Firefox-like browser and Chromium derivatives. Initially your window will 
+Firefox-like browsers and Chromium derivatives. Initially your window will 
 most likely look very different to the screenshots shown below, but just 
 follow the procedure step by step. 
 
@@ -115,7 +115,7 @@ Save the file with any name you like, but use extension '.txt'; e.g.
 
 
 ## Import tokens into viwX
-Open viwx's settings, enter section 'itvX account' and select 'Import 
+Open viwX's settings, enter section 'itvX account' and select 'Import 
 authentication tokens'. In the file browser that now appears, navigate to the file 
 you've just created. This can be a file exported from viwX on another device, 
 or a file with cookie data you've copied from a web browser.
