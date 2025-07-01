@@ -1,3 +1,9 @@
+[!IMPORTANT]
+Logging in with username and password is working again in viwX 1.6.2.
+The procedure described below is no longer necessary to sign in to your ITVX account, 
+but exporting and importing tokens remains avaialable in viwX.
+
+
 Alternative authentication methods
 ==================================
 
